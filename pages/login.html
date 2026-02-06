@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login - Harsha Happy Learning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html" class="logo"><div class="logo-icon">HHL</div><div class="logo-text">Harsha <span>Happy Learning</span></div></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="blog.html">Resources</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html" class="login-btn">Student Login</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section class="login-section">
+        <div class="login-card">
+            <div class="logo" style="justify-content: center; margin-bottom: 20px;">
+                <div class="logo-icon">HHL</div>
+            </div>
+            <h2>Student Login</h2>
+            <p class="subtitle">Access your learning dashboard</p>
+            
+            <form class="login-form">
+                <div class="form-group">
+                    <label>Email or Phone</label>
+                    <input type="text" id="email" required placeholder="Enter your email or phone">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" required placeholder="Enter your password">
+                </div>
+                <div class="forgot-link">
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+            </form>
+
+            <p style="margin-top: 20px; color: var(--text-gray); font-size: 0.9rem;">
+                Not enrolled yet? <a href="contact.html" style="color: var(--primary-orange);">Contact us to register</a>
+            </p>
+
+            <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0;">
+                <p style="font-size: 0.85rem; color: var(--text-gray);">
+                    <strong>Demo Credentials:</strong><br>
+                    Email: demo@harshahappylearning.com<br>
+                    Password: demo123
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

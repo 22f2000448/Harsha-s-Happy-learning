@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Harsha Happy Learning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html" class="logo"><div class="logo-icon">HHL</div><div class="logo-text">Harsha <span>Happy Learning</span></div></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="blog.html">Resources</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html" class="login-btn">Logout</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section class="dashboard" style="padding-top: 100px;">
+        <div class="container">
+            <div class="dashboard-header">
+                <div>
+                    <h2 style="color: var(--primary-blue);">Welcome back, Demo Student! 👋</h2>
+                    <p style="color: var(--text-gray);">Here's your learning progress</p>
+                </div>
+                <a href="contact.html" class="btn btn-primary">Need Help?</a>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>📚 My Courses</h3>
+                    <div style="padding: 15px 0; border-bottom: 1px solid var(--light-gray);">
+                        <h4 style="color: var(--primary-blue);">Cloud AI DevOps</h4>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Progress: 65%</p>
+                        <div style="background: var(--light-gray); height: 8px; border-radius: 4px; margin-top: 10px;">
+                            <div style="background: var(--primary-orange); width: 65%; height: 100%; border-radius: 4px;"></div>
+                        </div>
+                    </div>
+                    <div style="padding: 15px 0;">
+                        <h4 style="color: var(--primary-blue);">Linux Administration</h4>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Progress: 100% ✅</p>
+                        <div style="background: var(--light-gray); height: 8px; border-radius: 4px; margin-top: 10px;">
+                            <div style="background: #10b981; width: 100%; height: 100%; border-radius: 4px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>📅 Upcoming Classes</h3>
+                    <div style="padding: 15px 0; border-bottom: 1px solid var(--light-gray);">
+                        <p style="color: var(--primary-blue); font-weight: 600;">Docker & Containers</p>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Tomorrow, 7:00 PM</p>
+                        <p style="font-size: 0.85rem; color: var(--primary-orange);">Trainer: Ankit</p>
+                    </div>
+                    <div style="padding: 15px 0; border-bottom: 1px solid var(--light-gray);">
+                        <p style="color: var(--primary-blue); font-weight: 600;">Kubernetes Basics</p>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Saturday, 10:00 AM</p>
+                        <p style="font-size: 0.85rem; color: var(--primary-orange);">Trainer: Vamsikrishna</p>
+                    </div>
+                    <div style="padding: 15px 0;">
+                        <p style="color: var(--primary-blue); font-weight: 600;">CI/CD with Jenkins</p>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Sunday, 11:00 AM</p>
+                        <p style="font-size: 0.85rem; color: var(--primary-orange);">Trainer: Ankit</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>📢 Announcements</h3>
+                    <div style="padding: 15px 0; border-bottom: 1px solid var(--light-gray);">
+                        <p style="color: var(--primary-blue); font-weight: 600;">🎉 New Batch Starting!</p>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">AI & ML batch starts next Monday. Refer a friend and get 10% off!</p>
+                        <p style="font-size: 0.8rem; color: var(--text-gray); margin-top: 5px;">2 days ago</p>
+                    </div>
+                    <div style="padding: 15px 0;">
+                        <p style="color: var(--primary-blue); font-weight: 600;">📝 Assignment Due</p>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Docker hands-on assignment due by Friday.</p>
+                        <p style="font-size: 0.8rem; color: var(--text-gray); margin-top: 5px;">1 week ago</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>📁 Study Materials</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--light-gray);">
+                            <a href="#" style="color: var(--primary-blue); display: flex; align-items: center; gap: 10px;">
+                                📄 AWS EC2 & VPC Guide.pdf
+                            </a>
+                        </li>
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--light-gray);">
+                            <a href="#" style="color: var(--primary-blue); display: flex; align-items: center; gap: 10px;">
+                                📄 Docker Cheatsheet.pdf
+                            </a>
+                        </li>
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--light-gray);">
+                            <a href="#" style="color: var(--primary-blue); display: flex; align-items: center; gap: 10px;">
+                                📄 Kubernetes Basics Slides.pdf
+                            </a>
+                        </li>
+                        <li style="padding: 12px 0;">
+                            <a href="#" style="color: var(--primary-blue); display: flex; align-items: center; gap: 10px;">
+                                💻 Lab Files - Terraform
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>🎥 Recorded Sessions</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--light-gray);">
+                            <a href="#" style="color: var(--primary-blue);">
+                                ▶️ Linux Basics - Session 1
+                            </a>
+                            <p style="font-size: 0.8rem; color: var(--text-gray);">Duration: 1h 30m</p>
+                        </li>
+                        <li style="padding: 12px 0; border-bottom: 1px solid var(--light-gray);">
+                            <a href="#" style="color: var(--primary-blue);">
+                                ▶️ AWS EC2 Deep Dive
+                            </a>
+                            <p style="font-size: 0.8rem; color: var(--text-gray);">Duration: 2h 15m</p>
+                        </li>
+                        <li style="padding: 12px 0;">
+                            <a href="#" style="color: var(--primary-blue);">
+                                ▶️ Git & GitHub Workshop
+                            </a>
+                            <p style="font-size: 0.8rem; color: var(--text-gray);">Duration: 1h 45m</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>🆘 Support</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 20px;">Need help with your course or have questions?</p>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; text-align: center;">Contact Support</a>
+                    <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--light-gray);">
+                        <p style="font-size: 0.9rem;"><strong>Your Mentor:</strong> Harsha</p>
+                        <p style="font-size: 0.9rem; color: var(--text-gray);">📧 careers@happyminds.ai</p>
+                        <p style="font-size: 0.9rem; color: var(--text-gray);">📞 +91 97386 05825</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 40px;">
+        <div class="container">
+            <div class="footer-bottom"><p>&copy; 2024 Harsha Happy Learning. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>
